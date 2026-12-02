@@ -1,5 +1,17 @@
-pandas
-requests
-xlrd
-openpyxl
-tzdata
+# Versiones fijas, también las dependencias indirectas, para que el workflow no instale
+# automáticamente una versión nueva (y posiblemente comprometida) de ningún paquete.
+# Para actualizar: cambiar las versiones a mano y probar el script antes de subirlo.
+pandas==2.3.3
+numpy==2.2.6
+python-dateutil==2.9.0.post0
+pytz==2026.3.post1
+six==1.17.0
+tzdata==2026.4
+requests==2.34.2
+certifi==2026.10.23
+charset-normalizer==3.5.1
+idna==3.19
+urllib3==2.7.0
+xlrd==2.0.2
+openpyxl==3.1.5
+et-xmlfile==2.0.0
